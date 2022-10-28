@@ -15,7 +15,7 @@ Due to the COVID-19 pandemic, college students lost the chance to get to know pe
 *Pitapat Campus* will meet the demand to find boyfriends or girlfriends in the same college online. Students who want to be campus mates will use this software.
 The customers will read this document when they want to know the overall features of the service or the purposes of the developers.
 
-<img src='everytime.jpeg' width=200 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/everytime.jpeg' width=200 />
 <figcaption>- Dating board in Everytime</figcaption>
 
 ## Competitive Landscape
