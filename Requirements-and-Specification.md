@@ -255,23 +255,23 @@ Compared to competitive services, *Pitapat Campus* provides an efficient method 
 
 ### Signing Up with Email Verification
 
-<img src='sign-up.png' height=300 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/sign-up.png' height=300 />
 
 ### Creating a Profile
 
-<img src='create-profile.png' height=300 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/create-profile.png' height=300 />
 
 ### Search Page & Profile Detail Page & Pitapat List Page
 
-<img src='search-profile-pitapat.png' height=300 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/search-profile-pitapat.png' height=300 />
 
 ### Chat List Page & Chat Room Page
 
-<img src='chat.png' height=300 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/chat.png' height=300 />
 
 ### Profile Setting Page
 
-<img src='setting.png' height=300 />
+<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/docs/req-spec/setting.png' height=300 />
 
 ## Document Revision History
 
