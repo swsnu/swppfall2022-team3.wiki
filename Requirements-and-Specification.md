@@ -1,6 +1,6 @@
 # Pitapat Campus: Requirements and Specification
 
-Rev. 1.0, 10/12/2022
+Rev. 1.1, 10/28/2022
 
 ## Project Abstract
 
@@ -9,17 +9,13 @@ Users should sign up and log in to use the features of the services. Email authe
 Users can look at others' profiles in the search tab and send pitapat as an expression of affection for attractive mates. When receiving pitapat, the user can examine the requestor's profile and accept or reject the call. After granting the request, a private chatting room between matched users is opened and the pair can exchange messages.
 Since dating service is more appropriate for mobile, a user interface for mobile devices is designed priorly. There are four main views: search, request list, chatting list, and profile setting. Users can access each main view by pressing the corresponding icon in the navigation bar.
 
-## Document Revision History
-
-- Rev 1.0, 10/12/2022 - initial version
-
 ## Target Customers
 
 Due to the COVID-19 pandemic, college students lost the chance to get to know people in real life. Being campus mates (a.k.a CC, Campus Couple) has become much harder, so college students started to find their mates online. As a result, the "dating" board in Everytime, an online university community service, has been vitalized.
 *Pitapat Campus* will meet the demand to find boyfriends or girlfriends in the same college online. Students who want to be campus mates will use this software.
 The customers will read this document when they want to know the overall features of the service or the purposes of the developers.
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/everytime.jpeg' width=200 />
+<img src='everytime.jpeg' width=200 />
 <figcaption>- Dating board in Everytime</figcaption>
 
 ## Competitive Landscape
@@ -163,6 +159,23 @@ Compared to competitive services, *Pitapat Campus* provides an efficient method 
     - when: when the user check a received Pitapat and press Nah button to refuse
     - then: there is no matching up
 
+ ### Seeing the List of Pitapats Sent to Others
+
+- actor: a user who sent pitapats to others.
+- precondition: A User has sent pitapats to other users.
+- trigger: The user presses a pitapat icon on the navigation bar and clicks  the 'pitapats sent list' tab.
+- scenarios
+  - The list of Pitapats sent to others contains the receiver’s basic information such as a nickname, main profile image, and age.
+  - The user can see the profile detail of the sender by clicking the receiver’s main profile image.
+  - The user can cancel a pitapat by clicking the pitapat button which is already toggled on.
+- postconditions
+  - After canceling a pitapat, the received user's profile is removed from the list.
+- acceptance tests:
+  - (1)
+    - given: after sending Pitapats to others
+    - when: when the user checks a sent Pitapat and presses the pitapat button to cancel
+    - then: a received user is removed from the list, and the user is removed from the received pitapats list of the other user who just got canceled
+
 ### Entering the Chat Room List Page
 
 - actor: a user who has completed profile information
@@ -242,20 +255,25 @@ Compared to competitive services, *Pitapat Campus* provides an efficient method 
 
 ### Signing Up with Email Verification
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/sign-up.png' height=300 />
+<img src='sign-up.png' height=300 />
 
 ### Creating a Profile
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/create-profile.png' height=300 />
+<img src='create-profile.png' height=300 />
 
 ### Search Page & Profile Detail Page & Pitapat List Page
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/search-profile-pitapat.png' height=300 />
+<img src='search-profile-pitapat.png' height=300 />
 
 ### Chat List Page & Chat Room Page
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/chat.png' height=300 />
+<img src='chat.png' height=300 />
 
 ### Profile Setting Page
 
-<img src='https://github.com/swsnu/swppfall2022-team3/blob/main/req-spec/setting.png' height=300 />
+<img src='setting.png' height=300 />
+
+## Document Revision History
+
+- Rev. 1.0, 10/12/2022 - initial version
+- Rev. 1.1, 10/28/2022 - updated user stories & user interface
