@@ -7,20 +7,20 @@
 * QnA Session (4min)
 
 ### Introduction
-*Short Explanation
-*Target Customers
+* Short Explanation
+* Target Customers
 
 ### Design & Plan
-*MVC Design Pattern Diagram
-*Model Diagram
-*Controller Diagram
-*Frontend Design Diagram
-*Backend Design Chart
+* MVC Design Pattern Diagram
+* Model Diagram
+* Controller Diagram
+* Frontend Design Diagram
+* Backend Design Chart
 
 ### Live Demo
-*SignIn Page & Sign Up Page
-*Search Page
-*Pitapat List Page
-*Chat Page
+* SignIn Page & Sign Up Page
+* Search Page
+* Pitapat List Page
+* Chat Page
 
 
