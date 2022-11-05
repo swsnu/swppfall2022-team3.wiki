@@ -4,7 +4,7 @@
 * Introduction (1 min)
   * Short Explanation
     * What is different with existing app
-  * Target Customers
+    * Target Customers
 
 * Design & Plan (2 min)
   * MVC Design Pattern Diagram
