@@ -1,5 +1,4 @@
 # MidPresentation
-- - -
 ## Contents
 * Introduction (1 min)
   * Short Explanation
