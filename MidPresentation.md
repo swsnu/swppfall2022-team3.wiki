@@ -3,6 +3,7 @@
 ## Contents
 * Introduction (1 min)
   * Short Explanation
+    * What is different with existing app
   * Target Customers
 
 * Design & Plan (2 min)
