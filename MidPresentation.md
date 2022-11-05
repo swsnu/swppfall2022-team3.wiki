@@ -9,7 +9,7 @@
   * Model Diagram
   * Controller Diagram
   * Frontend Design Diagram
-* Backend Design Chart
+  * Backend Design Chart
 * Live Demo (3min)
   * SignIn Page & Sign Up Page
   * Search Page
