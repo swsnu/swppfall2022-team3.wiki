@@ -25,6 +25,6 @@
     * There are pitapats requested page and pitapats sent page
     * Accept a pitapat requested
   * Chat Page
-    * Accepting a pitapat makes a new friend on chat page
+    * Accepting a pitapat makes a new friend on the chat page
 
 * QnA Session (4 min)
