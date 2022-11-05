@@ -10,7 +10,7 @@
   * Model Diagram
   * Controller Diagram
   * Frontend Design Diagram
-  * Backend Design Chart
+  * Backend API Chart
 
 * Future Plan (0.5 min)
 
