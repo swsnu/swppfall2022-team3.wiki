@@ -15,9 +15,16 @@
 * Future Plan (0.5 min)
 
 * Live Demo (2.5 min)
-  * SignIn Page & Sign Up Page
-  * Search Page
+  * SignIn Page & SignUp Page
+    * SignUp with the school e-mail address
+  * Search Page & Profile Detail Page
+    * Shows a list of users
+    * Clicking a profile picture navigates to the profile detail page
+    * At the profile detail page, sends a pitapat to the user
   * Pitapat List Page
+    * There are pitapats requested page and pitapats sent page
+    * Accept a pitapat requested
   * Chat Page
+    * Accepting a pitapat makes a new friend on chat page
 
 * QnA Session (4 min)
