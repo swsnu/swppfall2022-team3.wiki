@@ -1,10 +1,10 @@
 # MidPresentation
 - - -
 ## Contents
-*Introduction (2min)
-*Design & Plan (1min)
-*Live Demo (3min)
-*QnA Session (4min)
+* Introduction (2min)
+* Design & Plan (1min)
+* Live Demo (3min)
+* QnA Session (4min)
 
 ### Introduction
 *Short Explanation
