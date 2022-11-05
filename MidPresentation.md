@@ -2,6 +2,8 @@
 - - -
 ## Contents
 * Introduction (2min)
+  * Short Explanation
+  * Target Customers
 * Design & Plan (1min)
 * Live Demo (3min)
 * QnA Session (4min)
