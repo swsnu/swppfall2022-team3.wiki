@@ -1,20 +1,11 @@
 # MidPresentation
 ## Contents
-* Introduction (1 min)
+* Introduction (2 min)
   * Short Explanation
-    * What is different with existing app
     * Target Customers
+    * What is different with existing app
 
-* Design & Plan (2 min)
-  * MVC Design Pattern Diagram
-  * Model Diagram
-  * Controller Diagram
-  * Frontend Design Diagram
-  * Backend API Chart
-
-* Future Plan (0.5 min)
-
-* Live Demo (2.5 min)
+* Live Demo (4 min)
   * SignIn Page & SignUp Page
     * SignUp with the school e-mail address
   * Search Page & Profile Detail Page
